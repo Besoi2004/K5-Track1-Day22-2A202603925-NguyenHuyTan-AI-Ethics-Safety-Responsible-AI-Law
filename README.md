@@ -88,7 +88,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin đầu bài
 
-- Họ và tên: Nguyễn Huy Tân
+- Họ và tên: Nguyễn Huy Tấn
 - Mã học viên: 2A202603925
 - Lớp: AI20K K5 Track 1
 - Ngành đã chọn: Y tế / symptom checker / health assistant
